@@ -1,0 +1,15 @@
+{
+  "name": "financial-expense-tracking",
+  "version": "1.0.0",
+  "description": "Full-stack personal finance and expense management analytics platform",
+  "main": "backend/src/server.js",
+  "scripts": {
+    "server": "node backend/src/server.js",
+    "client": "npm run dev --prefix frontend",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "build": "npm run build --prefix frontend"
+  },
+  "keywords": ["mern", "finance", "expense-tracker", "react", "nodejs", "mongodb"],
+  "author": "Nomula Srivar Reddy",
+  "license": "MIT"
+}
