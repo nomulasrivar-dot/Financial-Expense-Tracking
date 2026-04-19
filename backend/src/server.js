@@ -11,6 +11,7 @@ app.use(cors({ origin: process.env.CLIENT_URL || 'http://localhost:5173', creden
 app.use(express.json());
 app.use('/api/auth', require('./routes/authRoutes'));
 app.use('/api/transactions', require('./routes/transactionRoutes'));
+app.use('/api/analytics', require('./routes/analyticsRoutes'));
 
 app.get('/api/health', (req, res) => {
   res.json({ status: 'healthy', timestamp: new Date() });
